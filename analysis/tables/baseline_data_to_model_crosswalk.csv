@@ -1,0 +1,7 @@
+model_symbol,definition,status,reason,next_step
+D(t),Overall housing demand,Not observed,"New home sales are transactions, not total demanded housing units",Additional household/housing-demand series + model definition
+H(t),Available housing stock,Not observed,"New homes for sale are a market-specific unsold inventory, not total housing stock",Housing-stock level with compatible coverage
+alpha,Shortage-to-construction response,Not identified,Starts/completions are flows without observed D-H,Observed shortage and aligned construction response
+delta,Loss rate of housing stock,Not identified,Completions do not measure demolitions or stock losses,Housing removal/loss data or defensible assumption
+tau,Effective construction delay,Scenario reference only,Census average time applies to single-unit built-for-sale structures,Use as scenario; do not call it an estimated DDE lag
+"A, rho",Demand shock size and decay,Illustrative only,No observed shock path D(t) in this data,"Observed housing demand shock, or label hypothetical"
