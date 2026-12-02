@@ -10,9 +10,9 @@ URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST,COMPUTSA"
 def load_annual(path="data/housing_annual.csv", refresh=False):
     path = Path(path)
     if refresh or not path.exists():
-        path.mkdir(exist_ok=True, parents=True)
+        path.parent.mkdir(exist_ok=True, parents=True)
         monthly = pd.read_csv(URL, parse_dates=["observation_date"])
-        monthly.to_csv("data/RAW_FRED_STLOUISFED.csv")
+        monthly.to_csv(path.parent / "RAW_FRED_STLOUISFED.csv", index=False)
         monthly = monthly.rename(columns={"observation_date": "date"})
         for name in ("HOUST", "COMPUTSA"):
             monthly[name] = pd.to_numeric(monthly[name], errors="coerce")
@@ -40,3 +40,25 @@ def load_annual(path="data/housing_annual.csv", refresh=False):
         path.parent.mkdir(parents=True, exist_ok=True)
         annual.to_csv(path, index=False)
     return pd.read_csv(path)
+
+
+def load_context(path):
+    """Optional annual household/total-stock counts; not measured shortage."""
+    import numpy as np
+
+    df = pd.read_csv(path)
+    required = ["year", "households", "housing_units"]
+    if not set(required).issubset(df.columns):
+        raise ValueError(f"Context CSV must contain {required}")
+    df = df[required].apply(pd.to_numeric, errors="raise")
+    if (
+        not np.isfinite(df.to_numpy()).all()
+        or (df.year % 1 != 0).any()
+        or df.year.duplicated().any()
+        or (df[["households", "housing_units"]] <= 0).any().any()
+    ):
+        raise ValueError(
+            "Context requires unique integer years and finite positive counts"
+        )
+    df["year"] = df.year.astype(int)
+    return df.sort_values("year").reset_index(drop=True)
