@@ -1,0 +1,4 @@
+scenario,alpha,delta
+Original baseline,0.7,0.05
+Empirical fit,0.3181547534799228,0.0
+Conditional sensitivity,0.3558056044087609,0.001

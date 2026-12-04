@@ -2,5 +2,15 @@ __pycache__/
 *.pyc
 .venv/
 *.zip
+.DS_Store
+
 results/*
 results/
+
+# Include empirical research results
+!/empirical_analysis/Bifurcation_Analysis/results/
+!/empirical_analysis/Bifurcation_Analysis/results/**
+!/empirical_analysis/Demand_Shock_Analysis/results/
+!/empirical_analysis/Demand_Shock_Analysis/results/**
+!/empirical_analysis/Model_Diagnostics/results/
+!/empirical_analysis/Model_Diagnostics/results/**

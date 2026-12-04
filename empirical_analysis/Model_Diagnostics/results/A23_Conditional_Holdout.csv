@@ -1,0 +1,4 @@
+model,stock_RMSE,flow_RMSE
+conditional_DDE,1.2747555568708524,0.15573315714837138
+linear_stock_and_mean_flow,2.3798644207450876,0.4079909971676351
+conditional_constant_gap_and_mean_flow,2.4781787641872457,0.4079909971676351
