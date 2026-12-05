@@ -1,0 +1,9 @@
+design,dt,strict_order_fraction,double_vs_zero_fraction,median_relative_increase
+broad_uniform,0.005,1.0,1.0,2.0479624025121406
+broad_uniform,0.0025,1.0,1.0,2.0343627030343523
+narrow_uniform,0.005,1.0,1.0,0.9717260878231232
+narrow_uniform,0.0025,1.0,1.0,0.965651803547543
+bounded_normal,0.005,1.0,1.0,1.0770015814998959
+bounded_normal,0.0025,1.0,1.0,1.070492955797216
+broad_uniform_seed_637,0.005,1.0,1.0,2.0541767894810206
+broad_uniform_seed_637,0.0025,1.0,1.0,2.0404569918249846

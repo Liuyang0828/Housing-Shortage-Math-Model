@@ -1,0 +1,1 @@
+Full previous U01-U04 10,000 samples x 3 delays cross-check: parameters, burden, recovery, surplus, peak agree at atol=rtol=1e-10; missing recovery values match.

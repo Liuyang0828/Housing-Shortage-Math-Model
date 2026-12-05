@@ -1,0 +1,17 @@
+design,parameter,spearman_burden
+broad_uniform,alpha,-0.10363086594430868
+broad_uniform,delta,0.03429031247490312
+broad_uniform,A,0.854858908312589
+broad_uniform,rho,-0.45422789080227893
+narrow_uniform,alpha,-0.28716852373568524
+narrow_uniform,delta,-0.011608090160080901
+narrow_uniform,A,0.860835497812355
+narrow_uniform,rho,-0.3831055223310552
+bounded_normal,alpha,-0.27783483207034826
+bounded_normal,delta,-0.010271428062714279
+bounded_normal,A,0.8223035911470359
+bounded_normal,rho,-0.45150475188304756
+broad_uniform_seed_637,alpha,-0.07991992653119927
+broad_uniform_seed_637,delta,0.04132323766123238
+broad_uniform_seed_637,A,0.8549149431291495
+broad_uniform_seed_637,rho,-0.45409542066495423
